@@ -1,7 +1,7 @@
 [Home](home.md) <br>
 [Getting Started](getting-started)
 
-### Structure your Config:
+**Structure your Config:** <br>
 [Repositories](structure/repositories) <br>
 [Modules](structure/modules) <br>
 [Jobs](structure/jobs) <br>
@@ -11,9 +11,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Script Job](structure/jobs/script-job) <br>
 [Dependencies](structure/dependencies)
 
-### Working with Pusta:
+**Working with Pusta:**<br>
 [Workflow Commands](working/workflow-commands) <br>
 [Other Commands](working/other-commands)
 
-### Customizing Pusta:
+**Customizing Pusta:**<br>
 [Configuration](custom/configuration)
