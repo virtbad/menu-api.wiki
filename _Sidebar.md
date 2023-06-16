@@ -1,3 +1,4 @@
+<div style="font-size: 16px;">
 [Home](home.md) <br>
 [Getting Started](getting-started)
 
@@ -17,3 +18,4 @@
 
 **Customizing Pusta:**<br>
 [Configuration](custom/configuration)
+</div>
