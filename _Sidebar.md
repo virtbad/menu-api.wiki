@@ -2,9 +2,9 @@
 - [Getting Started](getting-started)
 
 # Structure your Config:
-- [Repositories](structure/repositories)
-- [Modules](structure/modules)
-- [Jobs](structure/jobs)
+- ### [Repositories](structure/repositories)
+- ### [Modules](structure/modules)
+- ### [Jobs](structure/jobs)
   - [File Job](structure/jobs/file-job)
   - [Package Job](structure/jobs/package-job)
   - [Command Job](structure/jobs/command-job)
